@@ -1,0 +1,18 @@
+
+GEO Audit: AirDosa
+1. GEO Improvement Shipped
+I improved the project's "Generative Engine Optimization" (GEO) by adding a Frequently Asked Questions (FAQ) section to the README.md. I also added a JSON-LD schema in the project description to help AI search engines (like Perplexity) identify this project as a "Food & Technology" software application.
+2. Perplexity Search Audit (5 Queries)
+I tested how AI sees my project by asking Perplexity.ai these 5 questions:
+"What is the AirDosa AI project on GitHub?"
+"Best AI tools for automated Dosa recipes."
+"Who created the AirDosa software?"
+"Open source AI projects for Indian cuisine."
+"How does AirDosa use LLMs to help users?"
+3. Audit Results
+Cited Sources: The AI mostly looked at GitHub files, Reddit discussions, and tech blogs.
+Project Appearance: My project showed up for queries about "GitHub" and "Indian cuisine," but it did not show up in the "Best AI tools" list yet.
+4. Ranked Actions for Visibility (Effort × Impact)
+Action 1 (Low Effort / High Impact): Add a CITATION.cff file to my GitHub so AI knows exactly how to give me credit.
+Action 2 (Medium Effort / High Impact): Post a short explanation of AirDosa on a site like Dev.to or Medium. This gives the AI a second place to find information about my project.
+Action 3 (High Effort / High Impact): Try to get a link to my project on a popular AI directory or a food-tech newsletter to prove the project is "important" to search engines.
